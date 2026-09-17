@@ -24,14 +24,14 @@ Add dependency.
 And you need to exclude original hazelcast, for example:
 
 ```xml
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-hazelcast</artifactId>
-            <exclusions>
-                <exclusion>
-                    <groupId>com.hazelcast</groupId>
-                    <artifactId>hazelcast</artifactId>
-                </exclusion>
-            </exclusions>
-        </dependency>
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-hazelcast</artifactId>
+        <exclusions>
+            <exclusion>
+                <groupId>com.hazelcast</groupId>
+                <artifactId>hazelcast</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
 ```
