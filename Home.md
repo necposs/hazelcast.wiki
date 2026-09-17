@@ -1,6 +1,8 @@
 # How to use forked version of Hazelcast
 
-Add jitpack repository to your pom.xml
+[JitPack page](https://jitpack.io/#necposs/hazelcast)
+
+Add the Jitpack repository to your pom.xml
 
 ```xml
 	<repositories>
