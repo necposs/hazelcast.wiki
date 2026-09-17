@@ -1,6 +1,9 @@
 # How to use forked version of Hazelcast
 
-[JitPack page](https://jitpack.io/#necposs/hazelcast)
+You can use JitPack to use the artifacts of forked Hazelcast.
+See details: [JitPack page](https://jitpack.io/#necposs/hazelcast)
+
+## Modify your pom.xml
 
 Add the Jitpack repository to your pom.xml
 
