@@ -20,7 +20,7 @@ Add dependency.
 
 ```xml
 	<dependency>
-	    <groupId>com.github.necposs.hazelcast</groupId>
+	    <groupId>com.github.necposs</groupId>
 	    <artifactId>hazelcast</artifactId>
 	    <version>v5.4.0-patch1</version>
 	</dependency>
