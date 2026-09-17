@@ -17,6 +17,6 @@ Add dependency.
 	<dependency>
 	    <groupId>com.github.necposs</groupId>
 	    <artifactId>hazelcast</artifactId>
-	    <version>5.4.0-patch1</version>
+	    <version>v5.4.0-patch1</version>
 	</dependency>
 ```
