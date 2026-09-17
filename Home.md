@@ -1,4 +1,4 @@
-# How to use
+# How to use forked version of Hazelcast
 
 Add jitpack repository to your pom.xml
 
