@@ -29,7 +29,7 @@ Add dependency.
 Current suppported versions are:
 
 * v5.4.0-patch1
-* v5.5.0-patch1
+* v5.6.0-patch1
 * v5.7.0-patch1
 
 And you need to exclude original hazelcast, for example:
